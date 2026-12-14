@@ -1,0 +1,19 @@
+enum Shape {
+    Circle(f64),
+    Rectangle(f64, f64),
+}
+
+fn area(shape: &Shape) -> f64 {
+    match shape {
+        Shape::Circle(r) => 3.14159 * r * r,
+        Shape::Rectangle(w, h) => w * h,
+    }
+}
+
+fn main() {
+    let shapes = [Shape::Circle(2.0), Shape::Rectangle(3.0, 4.0)];
+
+    for s in shapes.iter() {
+        println!("Area: {:.2}", area(s));
+    }
+}
