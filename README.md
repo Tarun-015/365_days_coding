@@ -1,14 +1,12 @@
 # 🚀 365 Days of Coding
 
-> **212 Days Completed. 153 Days Remaining. Let's Finish It.**
+> **294 Days Completed. 71 Days Remaining. Let's Finish It.**
 
 A journey to code consistently for **365 days**.
 
 This repository contains my progress, problems, projects, experiments, notes, and everything I learn throughout the challenge.
 
-I have already completed **212 days** of the challenge.
-
-Now, starting **21 September 2026**, I'm continuing with the remaining **153 days** and finishing what I started.
+I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **82 more days** and gone deep into two new languages, **Rust** and **Bash**.
 
 ---
 
@@ -17,18 +15,74 @@ Now, starting **21 September 2026**, I'm continuing with the remaining **153 day
 |                      |                       |
 | -------------------- | --------------------: |
 | 🎯 Total Challenge   |          **365 Days** |
-| ✅ Completed          |          **212 Days** |
-| 🔥 Remaining         |          **153 Days** |
+| ✅ Completed          |          **294 Days** |
+| 🔥 Remaining         |           **71 Days** |
 | 📅 Continuation Date | **21 September 2026** |
 | 🏁 Target Completion |  **20 February 2027** |
-| 📈 Progress          |             **58.1%** |
-| ⏳ Remaining          |             **41.9%** |
+| 📈 Progress          |             **80.5%** |
+| ⏳ Remaining          |             **19.5%** |
 
-### `212 / 365` ✅
+### `294 / 365` ✅
 
-**58.1% already done.**
+**80.5% done.**
 
-Now it's time to complete the remaining **41.9%**.
+Only **19.5%** left.
+
+```text
+365 DAYS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+██████████████████████████████░░░░░░░
+        294 completed       71 remaining
+
+             80.5%          19.5%
+```
+
+---
+
+# 🗺️ The Journey So Far
+
+| Days | Focus |
+| ---- | ----- |
+| 1 – 97 | Java, C++, Python, SQL, DSA, web development and IIT Madras questions |
+| 98 – 133 | Java and Python practice, IIT Madras OPPE preparation, interview practice |
+| 134 – 146 | R programming |
+| 147 – 195 | Java, DSA, operating systems and SQL |
+| 196 – 223 | NumPy, C, Java and IIT Madras coursework |
+| 224 – 278 | **Rust**: from ownership and borrowing to traits, generics, lifetimes, concurrency, macros and testing |
+| 279 – 294 | **Bash**: scripting, text processing, automation and system tools |
+
+---
+
+# 🛠️ Mini Projects
+
+Every few days a mini project combines the concepts learned so far.
+
+### 🦀 Rust
+
+| Day | Project | Concepts |
+| --- | ------- | -------- |
+| [234](Day-234%28Rust%29) | Student Management System | Structs, vectors |
+| [238](Day-238%28Rust%29) | Employee Record Manager | Ownership, borrowing |
+| [242](Day-242%28Rust%29) | Bank Account Manager | Structs, methods |
+| [246](Day-246%28Rust%29) | Library Management System | Enums, `Option`, `Result` |
+| [250](Day-250%28Rust%29) | Inventory Management System | `HashMap`, traits, custom errors |
+| [254](Day-254%28Rust%29) | Student Grade Analyzer | Generics, closures, lifetimes |
+| [258](Day-258%28Rust%29) | Task Manager | Modules, iterators, `Rc<RefCell<T>>` |
+| [262](Day-262%28Rust%29) | CSV Sales Report Analyzer | File I/O, error handling |
+| [266](Day-266%28Rust%29) | Employee Payroll System | Trait objects, operator overloading, unit tests |
+| [270](Day-270%28Rust%29) | Parallel Word Frequency Counter | Threads, `Arc<Mutex<T>>` |
+| [274](Day-274%28Rust%29) | Matrix Library with Linear Regression | Operator overloading, numerical methods |
+| [278](Day-278%28Rust%29) | Bootstrap Statistics Tool | Random number generation, statistics, closures |
+
+### 🐚 Bash
+
+| Day | Project | Concepts |
+| --- | ------- | -------- |
+| [282](Day-282%28Bash%29) | Log File Analyzer | `awk`, `sort`, `uniq`, pipelines |
+| [286](Day-286%28Bash%29) | Automated Backup Script | `tar`, rotation, `getopts`, dry runs |
+| [290](Day-290%28Bash%29) | CSV Data Cleaning Pipeline | Validation, `awk`, data quality reports |
+| [294](Day-294%28Bash%29) | System Health Monitor | `/proc`, thresholds, JSON output, exit codes |
 
 ---
 
@@ -57,35 +111,18 @@ The focus is on **consistent progress**.
 
 ---
 
-# 🔥 The Final 153 Days
-
-### Starting: 21 September 2026
-
-The first 212 days are already part of the journey.
-
-The remaining 153 days are about finishing it.
-
-```text
-365 DAYS
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-██████████████████████░░░░░░░░░░░░░░░
-        212 completed    153 remaining
-
-             58.1%        41.9%
-```
-
----
-
 # 🧭 What I'm Working On
 
 ## 💻 Programming
 
 * Python
 * Java
-* C++
+* C / C++
 * JavaScript
 * SQL
+* R
+* Rust
+* Bash
 
 ## 🧠 DSA & Problem Solving
 
@@ -117,6 +154,13 @@ The remaining 153 days are about finishing it.
 * Model evaluation
 * Practical ML projects
 
+## 🐚 Systems & Automation
+
+* Shell scripting
+* Text processing with `grep`, `sed` and `awk`
+* Automation and scheduling
+* System monitoring
+
 ## 🛠️ Projects
 
 Building practical projects to turn concepts into real-world skills.
@@ -125,37 +169,39 @@ Building practical projects to turn concepts into real-world skills.
 
 # 📂 Repository Structure
 
+Each day has its own folder, named with the day number and the topic:
+
 ```text
 365_days_coding/
 │
-├── Day-1/
-├── Day-2/
-├── Day-3/
+├── Day-1(topic)/
 ├── ...
-├── Day-212/
-│
-├── Day-213/
-├── Day-214/
+├── Day-224(Rust)/
+│   ├── README.md        # topics and key learnings
+│   ├── eg1.rs ... eg4.rs
+│   └── mini_proj.rs     # on project days
+├── ...
+├── Day-279(Bash)/
+│   ├── README.md
+│   ├── eg1.sh ... eg4.sh
+│   └── mini_proj.sh     # on project days
 ├── ...
 ├── Day-365/
 │
 └── README.md
 ```
 
-The previous **212 days remain preserved**.
-
-The continuation will start from:
-
-```text
-Day-213
-```
+Run any Rust example with `rustc eg1.rs && ./eg1`, and any Bash script with `bash eg1.sh`.
 
 ---
+
 # 🧱 What Matters
 
-The first **212 days prove that I can start and make progress.**
+The first **212 days proved that I can start and make progress.**
 
-The next **153 days are about finishing.**
+The last **82 days proved that I can come back and keep going.**
+
+The final **71 days are about finishing.**
 
 There will be days when:
 
@@ -175,9 +221,9 @@ The objective is not to make every day perfect.
 
 # 🏁 Finish What I Started
 
-**212 days are already done.**
+**294 days are done.**
 
-**153 days are left.**
+**71 days are left.**
 
 No need to start over.
 
@@ -195,10 +241,10 @@ One day at a time.
 
 ---
 
-## 🚀 153 Days To Go.
+## 🚀 71 Days To Go.
 
-### `212 / 365` ✅
+### `294 / 365` ✅
 
-### `153 / 365` ⏳
+### `71 / 365` ⏳
 
 **Let's finish the 365.**
