@@ -1,12 +1,12 @@
 # 🚀 365 Days of Coding
 
-> **297 Days Completed. 68 Days Remaining. Let's Finish It.**
+> **300 Days Completed. 65 Days Remaining. Let's Finish It.**
 
 A journey to code consistently for **365 days**.
 
 This repository contains my progress, problems, projects, experiments, notes, and everything I learn throughout the challenge.
 
-I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **85 more days** and gone deep into two new languages, **Rust** and **Bash**.
+I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **88 more days** and gone deep into two new languages, **Rust** and **Bash**.
 
 ---
 
@@ -15,27 +15,27 @@ I restarted the challenge on **21 September 2026** at Day 213. Since then I have
 |                      |                       |
 | -------------------- | --------------------: |
 | 🎯 Total Challenge   |          **365 Days** |
-| ✅ Completed          |          **297 Days** |
-| 🔥 Remaining         |           **68 Days** |
+| ✅ Completed          |          **300 Days** |
+| 🔥 Remaining         |           **65 Days** |
 | 📅 Continuation Date | **21 September 2026** |
 | 🏁 Target Completion |  **20 February 2027** |
-| 📈 Progress          |             **81.4%** |
-| ⏳ Remaining          |             **18.6%** |
+| 📈 Progress          |             **82.2%** |
+| ⏳ Remaining          |             **17.8%** |
 
-### `297 / 365` ✅
+### `300 / 365` ✅
 
-**81.4% done.**
+**82.2% done.**
 
-Only **18.6%** left.
+Only **17.8%** left.
 
 ```text
 365 DAYS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ██████████████████████████████░░░░░░░
-        297 completed       68 remaining
+        300 completed       65 remaining
 
-             81.4%          18.6%
+             82.2%          17.8%
 ```
 
 ---
@@ -50,7 +50,7 @@ Only **18.6%** left.
 | 147 – 195 | Java, DSA, operating systems and SQL |
 | 196 – 223 | NumPy, C, Java and IIT Madras coursework |
 | 224 – 278 | **Rust**: from ownership and borrowing to traits, generics, lifetimes, concurrency, macros and testing |
-| 279 – 297 | **Bash**: scripting, text processing, automation, debugging, git automation and system tools |
+| 279 – 300 | **Bash**: scripting, text processing, automation, debugging, git automation, JSON with `jq` and system tools |
 
 ---
 
@@ -83,6 +83,8 @@ Every few days a mini project combines the concepts learned so far.
 | [286](Day-286%28Bash%29) | Automated Backup Script | `tar`, rotation, `getopts`, dry runs |
 | [290](Day-290%28Bash%29) | CSV Data Cleaning Pipeline | Validation, `awk`, data quality reports |
 | [294](Day-294%28Bash%29) | System Health Monitor | `/proc`, thresholds, JSON output, exit codes |
+| [298](Day-298%28Bash%29) | Command-Line Task Manager | Subcommands, TSV storage, `awk`, date validation |
+| [300](Day-300%28Bash%29) | 365-Day Challenge Progress Tracker 🎉 | Scans this repo: progress, gaps, timeline, JSON output |
 
 ---
 
@@ -199,9 +201,9 @@ Run any Rust example with `rustc eg1.rs && ./eg1`, and any Bash script with `bas
 
 The first **212 days proved that I can start and make progress.**
 
-The last **85 days proved that I can come back and keep going.**
+The last **88 days proved that I can come back and keep going.**
 
-The final **68 days are about finishing.**
+The final **65 days are about finishing.**
 
 There will be days when:
 
@@ -221,9 +223,9 @@ The objective is not to make every day perfect.
 
 # 🏁 Finish What I Started
 
-**297 days are done.**
+**300 days are done.**
 
-**68 days are left.**
+**65 days are left.**
 
 No need to start over.
 
@@ -241,10 +243,10 @@ One day at a time.
 
 ---
 
-## 🚀 68 Days To Go.
+## 🚀 65 Days To Go.
 
-### `297 / 365` ✅
+### `300 / 365` ✅
 
-### `68 / 365` ⏳
+### `65 / 365` ⏳
 
 **Let's finish the 365.**
