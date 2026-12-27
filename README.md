@@ -1,12 +1,12 @@
 # 🚀 365 Days of Coding
 
-> **302 Days Completed. 63 Days Remaining. Let's Finish It.**
+> **304 Days Completed. 61 Days Remaining. Let's Finish It.**
 
 A journey to code consistently for **365 days**.
 
 This repository contains my progress, problems, projects, experiments, notes, and everything I learn throughout the challenge.
 
-I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **90 more days**, gone deep into **Rust** and **Bash**, and started **JavaScript**.
+I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **92 more days**, gone deep into **Rust** and **Bash**, and started **JavaScript**.
 
 ---
 
@@ -15,27 +15,27 @@ I restarted the challenge on **21 September 2026** at Day 213. Since then I have
 |                      |                       |
 | -------------------- | --------------------: |
 | 🎯 Total Challenge   |          **365 Days** |
-| ✅ Completed          |          **302 Days** |
-| 🔥 Remaining         |           **63 Days** |
+| ✅ Completed          |          **304 Days** |
+| 🔥 Remaining         |           **61 Days** |
 | 📅 Continuation Date | **21 September 2026** |
 | 🏁 Target Completion |  **20 February 2027** |
-| 📈 Progress          |             **82.7%** |
-| ⏳ Remaining          |             **17.3%** |
+| 📈 Progress          |             **83.3%** |
+| ⏳ Remaining          |             **16.7%** |
 
-### `302 / 365` ✅
+### `304 / 365` ✅
 
-**82.7% done.**
+**83.3% done.**
 
-Only **17.3%** left.
+Only **16.7%** left.
 
 ```text
 365 DAYS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ███████████████████████████████░░░░░░
-        302 completed       63 remaining
+        304 completed       61 remaining
 
-             82.7%          17.3%
+             83.3%          16.7%
 ```
 
 ---
@@ -51,7 +51,7 @@ Only **17.3%** left.
 | 196 – 223 | NumPy, C, Java and IIT Madras coursework |
 | 224 – 278 | **Rust**: from ownership and borrowing to traits, generics, lifetimes, concurrency, macros and testing |
 | 279 – 300 | **Bash**: scripting, text processing, automation, debugging, git automation, JSON with `jq` and system tools |
-| 301 – 302 | **JavaScript**: types, operators, functions, arrays and objects |
+| 301 – 304 | **JavaScript**: types, operators, functions, arrays, objects, control flow, strings, errors and a Node.js CLI |
 
 ---
 
@@ -86,6 +86,12 @@ Every few days a mini project combines the concepts learned so far.
 | [294](Day-294%28Bash%29) | System Health Monitor | `/proc`, thresholds, JSON output, exit codes |
 | [298](Day-298%28Bash%29) | Command-Line Task Manager | Subcommands, TSV storage, `awk`, date validation |
 | [300](Day-300%28Bash%29) | 365-Day Challenge Progress Tracker 🎉 | Scans this repo: progress, gaps, timeline, JSON output |
+
+### 🟨 JavaScript
+
+| Day | Project | Concepts |
+| --- | ------- | -------- |
+| [304](Day-304%28JavaScript%29) | Expense Tracker CLI | Node.js, `process.argv`, JSON storage, validation, built-in tests |
 
 ---
 
@@ -190,7 +196,8 @@ Each day has its own folder, named with the day number and the topic:
 │   └── mini_proj.sh     # on project days
 ├── Day-301(JavaScript)/
 │   ├── README.md
-│   └── eg1.js ... eg4.js
+│   ├── eg1.js ... eg4.js
+│   └── mini_proj.js     # on project days
 ├── ...
 ├── Day-365/
 │
@@ -205,9 +212,9 @@ Run any Rust example with `rustc eg1.rs && ./eg1`, any Bash script with `bash eg
 
 The first **212 days proved that I can start and make progress.**
 
-The last **90 days proved that I can come back and keep going.**
+The last **92 days proved that I can come back and keep going.**
 
-The final **63 days are about finishing.**
+The final **61 days are about finishing.**
 
 There will be days when:
 
@@ -227,9 +234,9 @@ The objective is not to make every day perfect.
 
 # 🏁 Finish What I Started
 
-**302 days are done.**
+**304 days are done.**
 
-**63 days are left.**
+**61 days are left.**
 
 No need to start over.
 
@@ -247,10 +254,10 @@ One day at a time.
 
 ---
 
-## 🚀 63 Days To Go.
+## 🚀 61 Days To Go.
 
-### `302 / 365` ✅
+### `304 / 365` ✅
 
-### `63 / 365` ⏳
+### `61 / 365` ⏳
 
 **Let's finish the 365.**
