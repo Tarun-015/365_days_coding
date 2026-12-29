@@ -1,12 +1,12 @@
 # 🚀 365 Days of Coding
 
-> **306 Days Completed. 59 Days Remaining. Let's Finish It.**
+> **308 Days Completed. 57 Days Remaining. Let's Finish It.**
 
 A journey to code consistently for **365 days**.
 
 This repository contains my progress, problems, projects, experiments, notes, and everything I learn throughout the challenge.
 
-I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **94 more days**, gone deep into **Rust** and **Bash**, and started **JavaScript**.
+I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **96 more days**, gone deep into **Rust** and **Bash**, and started **JavaScript**.
 
 ---
 
@@ -15,27 +15,27 @@ I restarted the challenge on **21 September 2026** at Day 213. Since then I have
 |                      |                       |
 | -------------------- | --------------------: |
 | 🎯 Total Challenge   |          **365 Days** |
-| ✅ Completed          |          **306 Days** |
-| 🔥 Remaining         |           **59 Days** |
+| ✅ Completed          |          **308 Days** |
+| 🔥 Remaining         |           **57 Days** |
 | 📅 Continuation Date | **21 September 2026** |
 | 🏁 Target Completion |  **20 February 2027** |
-| 📈 Progress          |             **83.8%** |
-| ⏳ Remaining          |             **16.2%** |
+| 📈 Progress          |             **84.4%** |
+| ⏳ Remaining          |             **15.6%** |
 
-### `306 / 365` ✅
+### `308 / 365` ✅
 
-**83.8% done.**
+**84.4% done.**
 
-Only **16.2%** left.
+Only **15.6%** left.
 
 ```text
 365 DAYS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ███████████████████████████████░░░░░░
-        306 completed       59 remaining
+        308 completed       57 remaining
 
-             83.8%          16.2%
+             84.4%          15.6%
 ```
 
 ---
@@ -51,7 +51,7 @@ Only **16.2%** left.
 | 196 – 223 | NumPy, C, Java and IIT Madras coursework |
 | 224 – 278 | **Rust**: from ownership and borrowing to traits, generics, lifetimes, concurrency, macros and testing |
 | 279 – 300 | **Bash**: scripting, text processing, automation, debugging, git automation, JSON with `jq` and system tools |
-| 301 – 306 | **JavaScript**: types, functions, arrays, objects, control flow, errors, classes, async/await and a Node.js CLI |
+| 301 – 308 | **JavaScript & Node.js**: types, functions, objects, errors, classes, async/await, modules, a CLI and a REST API |
 
 ---
 
@@ -92,6 +92,7 @@ Every few days a mini project combines the concepts learned so far.
 | Day | Project | Concepts |
 | --- | ------- | -------- |
 | [304](Day-304%28JavaScript%29) | Expense Tracker CLI | Node.js, `process.argv`, JSON storage, validation, built-in tests |
+| [308](Day-308%28JavaScript%29) | REST API with Node's `http` Module | CRUD endpoints, status codes, validation, tests over real HTTP |
 
 ---
 
@@ -212,9 +213,9 @@ Run any Rust example with `rustc eg1.rs && ./eg1`, any Bash script with `bash eg
 
 The first **212 days proved that I can start and make progress.**
 
-The last **94 days proved that I can come back and keep going.**
+The last **96 days proved that I can come back and keep going.**
 
-The final **59 days are about finishing.**
+The final **57 days are about finishing.**
 
 There will be days when:
 
@@ -234,9 +235,9 @@ The objective is not to make every day perfect.
 
 # 🏁 Finish What I Started
 
-**306 days are done.**
+**308 days are done.**
 
-**59 days are left.**
+**57 days are left.**
 
 No need to start over.
 
@@ -254,10 +255,10 @@ One day at a time.
 
 ---
 
-## 🚀 59 Days To Go.
+## 🚀 57 Days To Go.
 
-### `306 / 365` ✅
+### `308 / 365` ✅
 
-### `59 / 365` ⏳
+### `57 / 365` ⏳
 
 **Let's finish the 365.**
