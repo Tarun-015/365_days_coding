@@ -1,12 +1,12 @@
 # 🚀 365 Days of Coding
 
-> **312 Days Completed. 53 Days Remaining. Let's Finish It.**
+> **314 Days Completed. 51 Days Remaining. Let's Finish It.**
 
 A journey to code consistently for **365 days**.
 
 This repository contains my progress, problems, projects, experiments, notes, and everything I learn throughout the challenge.
 
-I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **100 more days**, gone deep into **Rust** and **Bash**, and started **JavaScript**.
+I restarted the challenge on **21 September 2026** at Day 213. Since then I have completed **102 more days**, gone deep into **Rust** and **Bash**, and started **JavaScript**.
 
 ---
 
@@ -15,27 +15,27 @@ I restarted the challenge on **21 September 2026** at Day 213. Since then I have
 |                      |                       |
 | -------------------- | --------------------: |
 | 🎯 Total Challenge   |          **365 Days** |
-| ✅ Completed          |          **312 Days** |
-| 🔥 Remaining         |           **53 Days** |
+| ✅ Completed          |          **314 Days** |
+| 🔥 Remaining         |           **51 Days** |
 | 📅 Continuation Date | **21 September 2026** |
 | 🏁 Target Completion |  **20 February 2027** |
-| 📈 Progress          |             **85.5%** |
-| ⏳ Remaining          |             **14.5%** |
+| 📈 Progress          |             **86.0%** |
+| ⏳ Remaining          |             **14.0%** |
 
-### `312 / 365` ✅
+### `314 / 365` ✅
 
-**85.5% done.**
+**86.0% done.**
 
-Only **14.5%** left.
+Only **14.0%** left.
 
 ```text
 365 DAYS
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 ███████████████████████████████░░░░░░
-        312 completed       53 remaining
+        314 completed       51 remaining
 
-             85.5%          14.5%
+             86.0%          14.0%
 ```
 
 ---
@@ -51,7 +51,7 @@ Only **14.5%** left.
 | 196 – 223 | NumPy, C, Java and IIT Madras coursework |
 | 224 – 278 | **Rust**: from ownership and borrowing to traits, generics, lifetimes, concurrency, macros and testing |
 | 279 – 300 | **Bash**: scripting, text processing, automation, debugging, git automation, JSON with `jq` and system tools |
-| 301 – 312 | **JavaScript & Node.js**: types, functions, objects, errors, classes, async/await, modules, Map/Set, testing, generators and streams, two CLIs and a REST API |
+| 301 – 314 | **JavaScript & Node.js**: types, functions, objects, errors, classes, async/await, modules, Map/Set, testing, generators and streams, regex, fetch, two CLIs and a REST API |
 
 ---
 
@@ -214,9 +214,9 @@ Run any Rust example with `rustc eg1.rs && ./eg1`, any Bash script with `bash eg
 
 The first **212 days proved that I can start and make progress.**
 
-The last **100 days proved that I can come back and keep going.**
+The last **102 days proved that I can come back and keep going.**
 
-The final **53 days are about finishing.**
+The final **51 days are about finishing.**
 
 There will be days when:
 
@@ -236,9 +236,9 @@ The objective is not to make every day perfect.
 
 # 🏁 Finish What I Started
 
-**312 days are done.**
+**314 days are done.**
 
-**53 days are left.**
+**51 days are left.**
 
 No need to start over.
 
@@ -256,10 +256,10 @@ One day at a time.
 
 ---
 
-## 🚀 53 Days To Go.
+## 🚀 51 Days To Go.
 
-### `312 / 365` ✅
+### `314 / 365` ✅
 
-### `53 / 365` ⏳
+### `51 / 365` ⏳
 
 **Let's finish the 365.**
